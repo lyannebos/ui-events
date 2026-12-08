@@ -39,3 +39,18 @@ function maakScaleLinkGroter() {
  scaleLink.classList.toggle('scale')
  
 }
+
+
+// 3. & Link verplaatsen
+
+// Stap 1: & link selecteren met querySelector
+let moveLink = document.querySelector('a[href="#and"]')
+
+// Stap 2: addEventListener toevoegen aan transformLink
+moveLink.addEventListener('click', goTransform)
+
+
+// Stap 3: callback functie transformLink.classList.toggle
+function goTransform() {
+ moveLink.classList.toggle('move')
+}
