@@ -46,11 +46,25 @@ function maakScaleLinkGroter() {
 // Stap 1: & link selecteren met querySelector
 let moveLink = document.querySelector('a[href="#and"]')
 
-// Stap 2: addEventListener toevoegen aan transformLink
+// Stap 2: addEventListener toevoegen aan moveLink
 moveLink.addEventListener('click', goTransform)
 
 
-// Stap 3: callback functie transformLink.classList.toggle
+// Stap 3: callback functie moveLink.classList.toggle
 function goTransform() {
  moveLink.classList.toggle('move')
+}
+
+
+// 4. Development linkt shaken
+
+// Stap 1: Development link selecteren met querySelector
+let shakeLink = document.querySelector('a[href="#development"]')
+
+// Stap 2: addEventListener toevoegen aan shakeLink
+shakeLink.addEventListener('dblclick', goShake)
+
+// Stap 3: callback functie shakeLink..classList.toggle
+function goShake() {
+  shakeLink.classList.toggle('shake')
 }
