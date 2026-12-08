@@ -68,3 +68,17 @@ shakeLink.addEventListener('dblclick', goShake)
 function goShake() {
   shakeLink.classList.toggle('shake')
 }
+
+
+// 5. Sprint 5 color swap
+
+// Stap 1: Sprint 5 link selecteren
+let colorLink = document.querySelector('a[href="#sprint-5"]')
+
+// Stap 2: addEventListener toevoegen aan colorLink
+colorLink.addEventListener('click', flipColor)
+
+// Stap 3: callback functie flipColor
+function flipColor() {
+ colorLink.classList.toggle('swap')
+}
