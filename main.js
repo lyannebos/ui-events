@@ -82,3 +82,73 @@ colorLink.addEventListener('click', flipColor)
 function flipColor() {
  colorLink.classList.toggle('swap')
 }
+
+
+// 6. Fix tekst veranderen
+
+let fixLink = document.querySelector('a[href="#fix"]')
+
+fixLink.addEventListener('click', changeText)
+
+function changeText() {
+  fixLink.textContent = 'sike'
+}
+
+// 7. rotate animatie
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// // Stap 1: Sprint 5 link selecteren
+// let fixLink = document.querySelector('a[href="#fix"]')
+
+// // Stap 2: addEventListener toevoegen aan colorLink
+// fixLink.addEventListener('click', changeFixText)
+
+// // Stap 3: callback functie flipColor
+// function changeFixText() {
+//   fixLink.textContent = "hallo daar ben ik dan"
+// }
