@@ -131,7 +131,7 @@ a[href="#and"] {
 a[href="#development"].shake {
   position: relative;
   z-index: 1;
-  animation-name:--shake;
+  animation-name: --shake;
   animation-duration: .1s;
   animation-iteration-count: infinite;
   animation-timing-function: ease-in-out;
@@ -139,14 +139,41 @@ a[href="#development"].shake {
 
 @keyframes --shake {
   0% {
-   translate: -1em;
+    translate: -1em;
   }
 
   50% {
-   translate: 1em;
+    translate: 1em;
   }
 
   100% {
-   translate: -1em;
+    translate: -1em;
+  }
+}
+
+/* 5. kleur animatie op sprint 5*/
+a[href="#sprint-5"] {
+  position: relative;
+  z-index: 1;
+
+
+
+  &.swap {
+    background-color: aquamarine;
+    color: #050840;
+    animation-name: --color-fade;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+
+  }
+}
+
+@keyframes --color-fade {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
   }
 }
