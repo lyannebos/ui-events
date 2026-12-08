@@ -98,3 +98,16 @@ a[href="#design"] {
 
 
 /* Hieronder komen jouw animaties en stijlen */
+
+/* 3. translate animatie op & */
+a[href="#and"] {
+  position: relative;
+  z-index: 1;
+  transition: 1s;
+  
+
+  &.move {
+    translate:4em -4em;
+    background-color: var(--highlight-primary);
+  }
+}
